@@ -1,0 +1,16 @@
+{
+  "name": "grid-relay",
+  "version": "1.0.0",
+  "description": "Servidor de retransmissão do GRID Manager (relay WebSocket por código de convite).",
+  "type": "module",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
